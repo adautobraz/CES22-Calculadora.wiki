@@ -1,0 +1,1 @@
+Nesse exercício, foi possível trabalhar com a implementação de elementos básicos de interface gráfica, como botões, campos de texto e frames. O resultado final da calculadora pode ser visto no vídeo: https://youtu.be/Ks0mQBHQivw
